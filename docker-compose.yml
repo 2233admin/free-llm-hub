@@ -1,0 +1,57 @@
+version: '3.8'
+
+services:
+  kimi-free-api:
+    image: vinlic/kimi-free-api:latest
+    container_name: kimi-free-api
+    restart: unless-stopped
+    ports:
+      - "8010:8000"
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./data/kimi:/data
+
+  deepseek-free-api:
+    image: vinlic/deepseek-free-api:latest
+    container_name: deepseek-free-api
+    restart: unless-stopped
+    ports:
+      - "8011:8000"
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./data/deepseek:/data
+
+  doubao-free-api:
+    image: vinlic/doubao-free-api:latest
+    container_name: doubao-free-api
+    restart: unless-stopped
+    ports:
+      - "8012:8000"
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./data/doubao:/data
+
+  glm-free-api:
+    image: vinlic/glm-free-api:latest
+    container_name: glm-free-api
+    restart: unless-stopped
+    ports:
+      - "8013:8000"
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./data/glm:/data
+
+  qwen-free-api:
+    image: vinlic/qwen-free-api:latest
+    container_name: qwen-free-api
+    restart: unless-stopped
+    ports:
+      - "8014:8000"
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./data/qwen:/data
