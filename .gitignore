@@ -3,3 +3,8 @@ data/
 node_modules/
 .DS_Store
 *.log
+.gitnexus
+.claude/
+.omc/
+AGENTS.md
+CLAUDE.md
